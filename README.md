@@ -42,7 +42,7 @@ Condition-based alerts (ABOVE/BELOW) with in-app notifications and trigger histo
 # Tech Stack
 
 * **Languages:** ArkTS, ArkUI
-* **Framework:** HarmonyOS NEXT SDK 6.0
+* **Framework:** HarmonyOS SDK 6.0
 * **Architecture:** Navigation component + Services + Stores pattern
 * **Persistence:** @ohos.data.preferences
 
